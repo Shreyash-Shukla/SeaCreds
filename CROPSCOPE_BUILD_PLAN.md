@@ -1,6 +1,6 @@
 # CropScope — proposed build plan
 
-**Decision for review, 25 October 2026.** Build a small, separate Python application called **CropScope**. This document is the scope to approve before implementation. No app code has been started.
+**Implementation status, 29 October 2026.** Build a small, separate Python application called **CropScope**. Phases 0 and 1 are complete in the separate [CropScope repository](https://github.com/Shreyash-Shukla/CropScope); later phases remain planned work. Phase 1 provides user-drawn or coordinate-entered rectangles, crop and growth-stage input, and a live seven-day forecast of rain, maximum temperature, and ET₀ for the selected area's centre.
 
 ## 1. What the finished prototype will do
 
