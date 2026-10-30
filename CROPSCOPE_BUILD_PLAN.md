@@ -1,6 +1,6 @@
 # CropScope — proposed build plan
 
-**Implementation status, 30 October 2026.** Build a small, separate Python application called **CropScope**. Phases 0, 1, and 2 are complete in the separate [CropScope repository](https://github.com/Shreyash-Shukla/CropScope); later phases remain planned work. Phase 1 provides user-drawn or coordinate-entered rectangles, crop and growth-stage input, and a live seven-day forecast of rain, maximum temperature, and ET₀ for the selected area's centre. Phase 2 adds an area-specific recent Sentinel-2 scene search, scene provenance, and cropped red/NIR previews. Cloud masking and NDVI remain Phase 3 work.
+**Implementation status, 30 October 2026.** Build a small, separate Python application called **CropScope**. Phases 0–3 are complete in the separate [CropScope repository](https://github.com/Shreyash-Shukla/CropScope); later phases remain planned work. Phase 1 provides user-drawn or coordinate-entered rectangles, crop and growth-stage input, and a live seven-day forecast of rain, maximum temperature, and ET₀ for the selected area's centre. Phase 2 adds an area-specific recent Sentinel-2 scene search, scene provenance, and cropped red/NIR previews. Phase 3 adds scale/offset-corrected, scene-classification-masked NDVI, mean/median, and usable-pixel percentage, with a quality message when too few pixels are usable.
 
 ## 1. What the finished prototype will do
 
